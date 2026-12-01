@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b48vo4on5wt6f"]
+
+[ext_resource type="Texture2D" uid="uid://bhvc38qmxh2js" path="res://assets/sprites/environment/blackout_simple_tileset_16px.png" id="1_4hriv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_upq5i"]
+size = Vector2(16, 18)
+
+[node name="stairs" type="AnimatableBody2D" unique_id=1496590875]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=384945702]
+texture = ExtResource("1_4hriv")
+region_enabled = true
+region_rect = Rect2(0, 14, 16, 19)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=876194412]
+visible = false
+shape = SubResource("RectangleShape2D_upq5i")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
