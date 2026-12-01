@@ -16,3 +16,6 @@ THE_BLACKOUT.exe (the game executable)
 THE_BLACKOUT.pck (the data file)
 Double-click THE_BLACKOUT.exe to launch the game. No installation is required—just run the executable directly.
 Play the game, explore the Maintenance Room, and confirm the player moves and jumps.
+
+Basic help from ChatGPT is used with in-game assets, but it's a lil bit modified by me 
+Screenshots of in-game and while game dev are uploaded already
