@@ -3522,6 +3522,6 @@ metadata/_edit_lock_ = true
 collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=984279105]
-position = Vector2(1836, 661)
+position = Vector2(2665, 550.00006)
 scale = Vector2(5, 5)
 shape = SubResource("WorldBoundaryShape2D_upq5i")
