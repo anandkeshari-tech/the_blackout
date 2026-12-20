@@ -1,21 +1,52 @@
-The Blackout
+# THE BLACKOUT
 
-WHAT IT IS-
- A 2d game made in Godot using basic scripts and tiles, made by me (Anand Keshari) for the Taiyaki Hack Club event for game development 
-It's a small game that I have made myself
-WHAT'S BUILT FOR FAR-
-A basic dark environment with a goofy character is made with a small map to play on
-HOW TO DOWNLOAD AND RUN
-Go to the game’s itch.io page: (https://anandkeshari-tech.itch.io/the-blackout) (public account)
-Click the green Download button on the page.
-The file THE_BLACKOUT_windows.zip will download automatically.
-Locate the ZIP file in your Downloads folder (or wherever your browser saved it).
-Right-click the ZIP file and select Extract All (Windows) or Extract (macOS).
-A new folder named THE_BLACKOUT will appear containing:
-THE_BLACKOUT.exe (the game executable)
-THE_BLACKOUT.pck (the data file)
-Double-click THE_BLACKOUT.exe to launch the game. No installation is required—just run the executable directly.
-Play the game, explore the Maintenance Room, and confirm the player moves and jumps.
+a atmospheric 2d pixel-art horror platformer built in godot 4.
 
-Basic help from ChatGPT is used with in-game error detection 
-Screenshots of in-game and while game dev are uploaded already
+## Description
+
+THE BLACKOUT is a spooky horror platformer set deep inside an abandoned, pitch-black underground industrial research facility. u play as a hooded survivor exploring dark corridors, solving environmental puzzles, and navigating hazards. the main gameplay mechanic centers around ur flashlight—it isn't just for decoration, it actively reveals hidden platforms, secret doors, and clues u need to survive the Maintenance Room and escape the facility.
+
+## Screenshots
+<img width="1920" height="1019" alt="Screenshot 2026-11-26 213406" src="https://github.com/user-attachments/assets/65e2c78a-dd64-4c99-a8b8-46e77651cf67" />
+
+
+## Getting Started
+
+### Dependencies
+
+- Operating System: Windows 10 or Windows 11 PC
+- Engi Godot 4 
+
+### Installing
+
+1. go to the itch.io download page for the game
+2. download the `THE_BLACKOUT_windows.zip` file
+3. extract the zip folder anywhere on ur pc
+
+### Executing program
+
+1. open the extracted folder
+2. make sure `THE_BLACKOUT.exe` and `THE_BLACKOUT.pck` are sitting right next to each other in the same folder
+3. double click `THE_BLACKOUT.exe` to launch and play!
+
+```bash
+# running via command line if needed
+./THE_BLACKOUT.exe
+```
+
+## Help
+
+common problems or issues:
+
+- **game shows a black screen or crashes on launch:** make sure u didn't separate the `.exe` file from the `.pck` file. they both need to be in the exact same folder to run!
+- **editor lagging:** if u open the project in godot source, use the lightweight 16px industrial tileset so it doesn't slow down ur laptop.
+
+```bash
+# quick tip for source code check
+project.godot is at the root directory
+```
+
+## License
+
+This project is open source and licensed under the [MIT](LICENSE) License - see the LICENSE file for details.
+note- as english isnt my main language so i have used Grammarly to correct grammatical errors so it may be detected in ai detectors
